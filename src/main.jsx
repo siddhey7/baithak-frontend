@@ -12,7 +12,7 @@ import SharedPlanner from './SharedPlanner.jsx';
 
 const ForceGraph = lazy(() => import('./ForceGraph.jsx'));
 const ThreeBackground = lazy(() => import('./ThreeBackground.jsx'));
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8085';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || 'https://baithak-api-abhinay.duckdns.org';
 const SOLVE_CONSTRAINTS = { mustSitWithWeight: 10, zonePreferenceWeight: 3, zoneTagPreferences: {} };
 const CSV_EXAMPLE = 'id,name,household,wheelchairAccess,mustSitWith,avoid,avoidZone\nguest-1,Asha Mehta,Mehta family,false,,,\nguest-2,Rohan Mehta,Mehta family,true,,guest-1,';
 
